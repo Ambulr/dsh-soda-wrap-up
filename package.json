@@ -1,11 +1,12 @@
 {
   "name": "dsh-soda-wrap-up",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "type": "module",
   "description": "Wrap-up status capsule for DeepSeek Harness: shows the progress, result and failure of a wrap-up state file in the session header and sidebar.",
   "exports": {
     ".": "./index.js",
-    "./client": "./client.js"
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "index.js",
@@ -13,7 +14,8 @@
     "cordis.patch.yml",
     "README.md",
     "README.zh.md",
-    "LICENSE"
+    "LICENSE",
+    "locale/*.json"
   ],
   "keywords": [
     "deepseek-harness",

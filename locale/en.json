@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wrap-up Status",
+    "description": "Shows wrap-up progress, result and failure in the session header and sidebar from the wrap-up state file."
+  }
+}

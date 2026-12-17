@@ -1,0 +1,6 @@
+# Wrap-up status capsule host + client bundle.
+- insert:
+    - id: dsh-wrap-up
+      name: 'dsh-soda-wrap-up'
+      config:
+        enabled: true

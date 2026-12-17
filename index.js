@@ -25,7 +25,7 @@ const ROUTE_BASE = '/dsh-wrap-up';
  */
 const STALE_MS = 120000;
 
-export const name = 'dsh-soda-wrap-up';
+export const name = 'dsh-wrap-up';
 export const inject = ['webServer', 'connection'];
 
 export function apply(ctx, config) {
@@ -106,7 +106,7 @@ function handleState(ctx, res) {
     state
       && state.status === 'running'
       && typeof state.updatedAt === 'number'
-      && now - state.updatedAt > STALE_MS,
+      && (now - state.updatedAt > STALE_MS || state.updatedAt - now > 60000),
   );
   sendJson(res, 200, { ok: true, state, now, stale });
 }
